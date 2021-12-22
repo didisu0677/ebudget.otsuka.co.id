@@ -1,0 +1,12 @@
+<IfModule authz_core_module>
+    order allow,deny
+    <FilesMatch "^flag\.png$">
+        allow from all
+    </FilesMatch>
+</IfModule>
+<IfModule !authz_core_module>
+    order allow,deny
+    <FilesMatch "^flag\.png$">
+        allow from all
+    </FilesMatch>
+</IfModule>
